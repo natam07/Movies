@@ -1,0 +1,60 @@
+.card {
+    padding: 10px;
+    max-width: 200px;
+    background: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.poster {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+button {
+    background: #e50914;
+    border: none;
+    margin: 5px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.info{
+    padding-top: 10px;
+}
+
+button:hover {
+    background-color: #3ab7f7;
+}
+
+
+/*Average's colors */
+.green {
+    color: #21d07a;
+    font-weight: bold;
+}
+
+.yellow {
+    color: #d2d531;
+    font-weight: bold;
+}
+
+.red {
+    color: #db2360;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    section {
+        padding-left: 15%;
+    }
+}
